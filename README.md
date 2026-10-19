@@ -15,14 +15,15 @@ What I'm working on:
 - [**spernakit**](https://github.com/NomadicDaddy/spernakit), a full-stack application template
   with auth, RBAC, workspaces, audit logs, scheduled work, and its own admin UI. Bun, Elysia,
   React, Drizzle.
-- [**htmx-debugger**](https://github.com/NomadicDaddy/htmx-debugger), a Chrome and Firefox
-  extension for debugging htmx applications, and my most-used piece of work by other people.
+- [**starsync**](https://github.com/NomadicDaddy/starsync), which archives starred GitHub
+  or Codeberg repositories locally.
 - [**agentwatch**](https://github.com/NomadicDaddy/agentwatch), which audits the endpoints,
   credentials, permissions, and dynamic tools an AI agent can reach.
 
 Also here: [podex](https://github.com/NomadicDaddy/podex), a PowerShell/Pode + htmx starter
-framework, and [starsync](https://github.com/NomadicDaddy/starsync), which archives starred GitHub
-or Codeberg repositories locally. Digging deeper into the back catalog, it gets
+framework, and [htmx-debugger](https://github.com/NomadicDaddy/htmx-debugger), a Chrome and Firefox
+extension for debugging htmx applications, and my most-used piece of work by other people.
+Digging deeper into the back catalog, it gets
 strange: [SemVer encoded into timestamps](https://github.com/NomadicDaddy/semts), a
 [WOPR decryption countdown](https://github.com/NomadicDaddy/wopr-decryptor), a
 [SQL](https://github.com/NomadicDaddy/eskew-ale) /
