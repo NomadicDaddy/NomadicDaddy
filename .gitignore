@@ -6,3 +6,4 @@ package-lock.json
 bun.lock
 /.aidd/
 /AGENTS.md
+/CONTEXT.md
