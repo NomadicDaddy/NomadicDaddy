@@ -9,6 +9,8 @@
 	},
 	"packageManager": "bun@1.4.3",
 	"scripts": {
-		"format": "bunx prettier --write ."
+		"check:leak-guard": "bun ./scripts/smokestack/run-bash.ts scripts/smokestack/check-leak-guard.sh",
+		"format": "bunx prettier --write .",
+		"prepare": "bun ./scripts/smokestack/run-bash.ts scripts/smokestack/hooks/leak-guard-setup.sh"
 	}
 }
