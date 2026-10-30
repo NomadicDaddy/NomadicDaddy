@@ -18,7 +18,7 @@ What I'm working on:
   [Overview and guides](https://nomadicdaddy.github.io/aidd/).
 - [**spernakit**](https://github.com/NomadicDaddy/spernakit), a full-stack application template
   with auth, RBAC, workspaces, audit logs, scheduled work, and its own admin UI. Bun, Elysia,
-  React, Drizzle.
+  React, Drizzle. [Overview and setup](https://nomadicdaddy.github.io/spernakit/).
 - [**starsync**](https://github.com/NomadicDaddy/starsync), which archives starred GitHub
   or Codeberg repositories locally.
 - [**agentwatch**](https://github.com/NomadicDaddy/agentwatch), which audits the endpoints,
@@ -36,5 +36,5 @@ database work, and [iHTML](https://github.com/NomadicDaddy/iHTML) and
 [Perl](https://github.com/NomadicDaddy/Perl) from the early 2000s, preserved as archives.
 
 Contact: [phillip@beazley.org](mailto:phillip@beazley.org) &middot;
-[field notes](https://beazley.org/) &middot;
+[Unattended](https://beazley.org/) &middot;
 [LinkedIn](https://www.linkedin.com/in/phillip-beazley/)
