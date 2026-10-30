@@ -16,17 +16,19 @@ What I'm working on:
   Historical [build proofs](https://github.com/NomadicDaddy/aidd-build-proofs) from seven
   instrumented application builds are public.
   [Overview and guides](https://nomadicdaddy.github.io/aidd/).
-- [**spernakit**](https://github.com/NomadicDaddy/spernakit), a full-stack application template
+- [**Spernakit**](https://github.com/NomadicDaddy/spernakit), a full-stack application template
   with auth, RBAC, workspaces, audit logs, scheduled work, and its own admin UI. Bun, Elysia,
   React, Drizzle. [Overview and setup](https://nomadicdaddy.github.io/spernakit/).
-- [**starsync**](https://github.com/NomadicDaddy/starsync), which archives starred GitHub
+- [**KeyStrike**](https://keystrike.app/), real-time multiplayer typing races.
+- [**StarSync**](https://github.com/NomadicDaddy/starsync), which archives starred GitHub
   or Codeberg repositories locally.
-- [**agentwatch**](https://github.com/NomadicDaddy/agentwatch), which audits the endpoints,
+- [**htmx-debugger**](https://github.com/NomadicDaddy/htmx-debugger), a Chrome and Firefox
+  extension for debugging htmx applications, and my most-used piece of work by other people.
+- [**Podex**](https://github.com/NomadicDaddy/podex), a PowerShell/Pode + htmx starter
+  framework for building web applications.
+- [**AgentWatch**](https://github.com/NomadicDaddy/agentwatch), which audits the endpoints,
   credentials, permissions, and dynamic tools an AI agent can reach.
 
-Also here: [podex](https://github.com/NomadicDaddy/podex), a PowerShell/Pode + htmx starter
-framework, and [htmx-debugger](https://github.com/NomadicDaddy/htmx-debugger), a Chrome and Firefox
-extension for debugging htmx applications, and my most-used piece of work by other people.
 Digging deeper into the back catalog, it gets
 strange: [SemVer encoded into timestamps](https://github.com/NomadicDaddy/semts), a
 [WOPR decryption countdown](https://github.com/NomadicDaddy/wopr-decryptor), a
