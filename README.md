@@ -7,6 +7,10 @@ agents focused, contained, and accountable.
 
 What I'm working on:
 
+- [**summon**](https://github.com/NomadicDaddy/summon), a Windows workspace for named
+  coding-agent sessions. A shared room, mail, work board, and diary help the sessions hand work
+  to each other and show me what needs my review. It uses the provider CLIs and accounts I already
+  have. [Overview and setup](https://nomadicdaddy.github.io/summon/).
 - [**aidd**](https://github.com/NomadicDaddy/aidd), a local control panel for AI coding work. It
   runs a plan → run → audit → review loop across different agents and models. aidd builds aidd.
   Historical [build proofs](https://github.com/NomadicDaddy/aidd-build-proofs) from seven
