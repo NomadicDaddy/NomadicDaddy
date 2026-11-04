@@ -10,17 +10,17 @@ What I'm working on:
 - [**summon**](https://github.com/NomadicDaddy/summon), a Windows workspace for named
   coding-agent sessions. A shared room, mail, work board, and diary help the sessions hand work
   to each other and show me what needs my review. It uses the provider CLIs and accounts I already
-  have. [Overview and setup](https://nomadicdaddy.github.io/summon/).
+  have. [Overview and setup](https://beazley.org/projects/summon/).
 - [**repose**](https://github.com/NomadicDaddy/repose), a native Windows desktop view of Git
   repositories, changes, diffs, branches, and history. [Release 1.0.0 and checksums](https://github.com/NomadicDaddy/repose/releases/tag/v1.0.0).
 - [**aidd**](https://github.com/NomadicDaddy/aidd), a local control panel for AI coding work. It
   runs a plan → run → audit → review loop across different agents and models. aidd builds aidd.
   Historical [build proofs](https://github.com/NomadicDaddy/aidd-build-proofs) from seven
   instrumented application builds are public.
-  [Overview and guides](https://nomadicdaddy.github.io/aidd/).
+  [Overview and guides](https://beazley.org/projects/aidd/).
 - [**Spernakit**](https://github.com/NomadicDaddy/spernakit), a full-stack application template
   with auth, RBAC, workspaces, audit logs, scheduled work, and its own admin UI. Bun, Elysia,
-  React, Drizzle. [Overview and setup](https://nomadicdaddy.github.io/spernakit/).
+  React, Drizzle. [Overview and setup](https://beazley.org/projects/spernakit/).
 - [**KeyStrike**](https://keystrike.app/), real-time multiplayer typing races.
 - [**StarSync**](https://github.com/NomadicDaddy/starsync), which archives starred GitHub
   or Codeberg repositories locally.
