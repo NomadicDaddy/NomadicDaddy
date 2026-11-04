@@ -11,6 +11,8 @@ What I'm working on:
   coding-agent sessions. A shared room, mail, work board, and diary help the sessions hand work
   to each other and show me what needs my review. It uses the provider CLIs and accounts I already
   have. [Overview and setup](https://nomadicdaddy.github.io/summon/).
+- [**repose**](https://github.com/NomadicDaddy/repose), a native Windows desktop view of Git
+  repositories, changes, diffs, branches, and history. [Release 1.0.0 and checksums](https://github.com/NomadicDaddy/repose/releases/tag/v1.0.0).
 - [**aidd**](https://github.com/NomadicDaddy/aidd), a local control panel for AI coding work. It
   runs a plan → run → audit → review loop across different agents and models. aidd builds aidd.
   Historical [build proofs](https://github.com/NomadicDaddy/aidd-build-proofs) from seven
