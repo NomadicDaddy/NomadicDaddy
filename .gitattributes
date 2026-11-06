@@ -1,0 +1,2 @@
+scripts/smokestack/*.sh text eol=lf
+scripts/smokestack/hooks/* text eol=lf
