@@ -13,7 +13,8 @@ What I'm working on:
   have. [Overview and setup](https://beazley.org/projects/summon/).
 - [**repose**](https://github.com/NomadicDaddy/repose), a native Windows desktop view of Git
   repositories, changes, diffs, branches, and history.
-  [Latest Windows release](https://github.com/NomadicDaddy/repose/releases/latest).
+  [Overview](https://beazley.org/projects/repose/) and
+  [latest Windows release](https://github.com/NomadicDaddy/repose/releases/latest).
 - [**aidd**](https://github.com/NomadicDaddy/aidd), a local control panel for AI coding work. It
   runs a plan → run → audit → review loop across different agents and models. aidd builds aidd.
   Historical [build proofs](https://github.com/NomadicDaddy/aidd-build-proofs) from seven
@@ -22,7 +23,13 @@ What I'm working on:
 - [**Spernakit**](https://github.com/NomadicDaddy/spernakit), a full-stack application template
   with auth, RBAC, workspaces, audit logs, scheduled work, and its own admin UI. Bun, Elysia,
   React, Drizzle. [Overview and setup](https://beazley.org/projects/spernakit/).
+- [**Lockstep**](https://beazley.org/projects/lockstep/), an Android app for studying two to four
+  languages side by side, offline and with no account. It's in testing on Google Play and not open
+  to everyone yet.
 - [**KeyStrike**](https://keystrike.app/), real-time multiplayer typing races.
+- [**Chain Reaction**](https://beazley.org/projects/chain-reaction/), a two-player board game from
+  a 1987 magazine listing. Play it in the browser, or online between an Amiga, a Commodore 64, and a
+  browser.
 - [**StarSync**](https://github.com/NomadicDaddy/starsync), which archives starred GitHub
   or Codeberg repositories locally.
 - [**htmx-debugger**](https://github.com/NomadicDaddy/htmx-debugger), a Chrome and Firefox
@@ -34,7 +41,7 @@ What I'm working on:
 
 Digging deeper into the back catalog, it gets
 strange: [SemVer encoded into timestamps](https://github.com/NomadicDaddy/semts), a
-[WOPR decryption countdown](https://github.com/NomadicDaddy/wopr-decryptor), a
+[WOPR decryption countdown](https://beazley.org/projects/wopr-decryptor/), a
 [SQL](https://github.com/NomadicDaddy/eskew-ale) /
 [data-dictionary](https://github.com/NomadicDaddy/CodeWrangler) archive from a longer stretch of
 database work, and [iHTML](https://github.com/NomadicDaddy/iHTML) and
